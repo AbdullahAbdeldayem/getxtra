@@ -809,11 +809,11 @@ class GetDelegate extends RouterDelegate<RouteDecoder>
     final wasPopup = await handlePopupRoutes(result: result);
     if (wasPopup) return true;
 
-    if (_canPop(popMode ?? backButtonPopMode)) {
-      await _pop(popMode ?? backButtonPopMode, result);
-      notifyListeners();
-      return true;
-    }
+    // if (_canPop(popMode ?? backButtonPopMode)) {
+    //   await _pop(popMode ?? backButtonPopMode, result);
+    //   notifyListeners();
+    //   return true;
+    // }
 
     return super.popRoute();
   }
